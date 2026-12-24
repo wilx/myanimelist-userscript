@@ -1,6 +1,6 @@
 {
   "name": "myanimelist-userscript",
-  "version": "1.0.152",
+  "version": "1.0.153",
   "description": "MyAnimeList improver.",
   "license": "BSD-2-Clause",
   "homepage": "https://github.com/wilx/myanimelist-userscript",
@@ -31,7 +31,6 @@
     "@eslint/js": "^10.0.1",
     "@types/arrive": "^2.4.4",
     "@webpack-cli/info": "^3.0.1",
-    "@webpack-cli/migrate": "^1.1.2",
     "babel-helper-flip-expressions": "^0.4.3",
     "babel-loader": "^10.1.1",
     "babel-plugin-minify-constant-folding": "^0.5.0",
