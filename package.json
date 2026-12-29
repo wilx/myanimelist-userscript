@@ -51,7 +51,7 @@
     "globals": "^17.15.1",
     "minimizer-webpack-plugin": "^5.16.2",
     "webpack": "^5.114.2",
-    "webpack-cli": "^7.3.3",
+    "webpack-cli": "^8.0.0",
     "webpack-userscript": "^3.2.3",
     "yarn-audit-html": "^7.3.2"
   },
